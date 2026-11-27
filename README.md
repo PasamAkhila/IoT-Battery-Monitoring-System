@@ -45,8 +45,6 @@ The NodeMCU ESP8266 acts as the central controller. The INA219 sensor measures b
 
 The information is displayed on the OLED and made available through a Wi-Fi web dashboard.
 
-![BMS Block Diagram](Images/BMS-Block-Diagram.png)
-
 ## Battery Parameters
 
 ### 1. State of Charge (SoC)
@@ -65,13 +63,10 @@ The system monitors battery operating conditions and identifies abnormal voltage
 
 The prototype is developed using a NodeMCU ESP8266, INA219 sensor, 18650 lithium-ion battery, DS18B20 temperature sensor and OLED display.
 
-![Hardware Setup](Images/BMS-Hardware-Setup.png)
-
 ## Web Dashboard
 
 The Wi-Fi dashboard provides remote access to measured battery parameters, including voltage, current, power, SoC, SoH and system status.
 
-![Web Dashboard](Images/BMS-Web-Dashboard.png)
 
 ## Expected Learning Outcomes
 
